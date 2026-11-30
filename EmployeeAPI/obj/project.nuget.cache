@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "wi950N+yMAw=",
+  "success": true,
+  "projectFilePath": "C:\\hcl training\\EmployeeManagement\\EmployeeAPI\\EmployeeAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\singh\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.13\\microsoft.aspnetcore.openapi.10.0.13.nupkg.sha512",
+    "C:\\Users\\singh\\.nuget\\packages\\microsoft.openapi\\2.12.2\\microsoft.openapi.2.12.2.nupkg.sha512"
+  ],
+  "logs": []
+}
